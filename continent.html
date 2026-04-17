@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>East Asia — SKYSCRAPERS</title>
+  <link rel="stylesheet" href="https://use.typekit.net/ftc8rtb.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo">SKYSCRAPERS</a>
+    <ul class="nav-links">
+      <li><a href="archive.html" class="active">Archive</a></li>
+      <li><a href="timeline.html">Timeline</a></li>
+      <li><a href="height.html">Height comparison</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- canvas gets drawn by continent.js -->
+  <div class="map-wrap">
+    <div id="map-container"></div>
+  </div>
+
+  <a href="archive.html" class="back-btn">← Back</a>
+
+  <!-- pin preview card (comes up on hover) -->
+  <div id="bld-card" role="tooltip">
+    <div class="card-img-placeholder"></div>
+    <div class="info">
+      <div class="name" id="card-name"></div>
+      <div class="loc"  id="card-loc"></div>
+      <div class="stats">
+        <div><div class="stat-val" id="card-h"></div><div class="stat-lbl">Height</div></div>
+        <div><div class="stat-val" id="card-yr"></div><div class="stat-lbl">Year</div></div>
+        <div><div class="stat-val" id="card-fl"></div><div class="stat-lbl">Floors</div></div>
+      </div>
+    </div>
+    <div class="hint">Click to view →</div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="continent.js"></script>
+</body>
+</html>

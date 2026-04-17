@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SKYSCRAPERS</title>
+
+  <!-- futura pt from typekit -->
+  <link rel="stylesheet" href="https://use.typekit.net/ftc8rtb.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- header nav shows up on every page -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <a href="index.html" class="nav-logo">SKYSCRAPERS</a>
+    <ul class="nav-links">
+      <li><a href="archive.html">Archive</a></li>
+      <li><a href="timeline.html">Timeline</a></li>
+      <li><a href="height.html">Height comparison</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main role="main">
+
+    <!-- hero intro -->
+    <section class="hero">
+      <h1 class="hero-title">SKYSCRAPERS</h1>
+      <p class="hero-sub">A global archive of the world's tallest buildings</p>
+      <a href="archive.html" class="hero-cta">Explore Archive</a>
+    </section>
+
+    <!-- featured buildings section -->
+    <!-- each card uses the same structure, different building data -->
+    <!-- shows that the building card component can be reused -->
+    <section class="featured">
+      <h2 class="section-title">Featured</h2>
+      <div class="card-grid">
+
+        <!-- card 1 -->
+        <a href="building.html?id=empire-state" class="bld-card">
+          <div class="bld-card-img"></div>
+          <h3 class="bld-card-title">Empire State Building</h3>
+          <p class="bld-card-loc">New York, USA</p>
+          <div class="bld-card-stats">
+            <div><span class="bld-card-val">443M</span><span class="bld-card-lbl">Height</span></div>
+            <div><span class="bld-card-val">1931</span><span class="bld-card-lbl">Year</span></div>
+            <div><span class="bld-card-val">102</span><span class="bld-card-lbl">Floors</span></div>
+          </div>
+          <span class="bld-card-link">Click to view →</span>
+        </a>
+
+        <!-- card 2 -->
+        <a href="building.html?id=shanghai-tower" class="bld-card">
+          <div class="bld-card-img"></div>
+          <h3 class="bld-card-title">Shanghai Tower</h3>
+          <p class="bld-card-loc">Shanghai, China</p>
+          <div class="bld-card-stats">
+            <div><span class="bld-card-val">632M</span><span class="bld-card-lbl">Height</span></div>
+            <div><span class="bld-card-val">2015</span><span class="bld-card-lbl">Year</span></div>
+            <div><span class="bld-card-val">128</span><span class="bld-card-lbl">Floors</span></div>
+          </div>
+          <span class="bld-card-link">Click to view →</span>
+        </a>
+
+        <!-- card 3 -->
+        <a href="building.html?id=burj-khalifa" class="bld-card">
+          <div class="bld-card-img"></div>
+          <h3 class="bld-card-title">Burj Khalifa</h3>
+          <p class="bld-card-loc">Dubai, UAE</p>
+          <div class="bld-card-stats">
+            <div><span class="bld-card-val">828M</span><span class="bld-card-lbl">Height</span></div>
+            <div><span class="bld-card-val">2010</span><span class="bld-card-lbl">Year</span></div>
+            <div><span class="bld-card-val">163</span><span class="bld-card-lbl">Floors</span></div>
+          </div>
+          <span class="bld-card-link">Click to view →</span>
+        </a>
+
+        <!-- card 4 -->
+        <a href="building.html?id=cn-tower" class="bld-card">
+          <div class="bld-card-img"></div>
+          <h3 class="bld-card-title">CN Tower</h3>
+          <p class="bld-card-loc">Toronto, Canada</p>
+          <div class="bld-card-stats">
+            <div><span class="bld-card-val">553M</span><span class="bld-card-lbl">Height</span></div>
+            <div><span class="bld-card-val">1976</span><span class="bld-card-lbl">Year</span></div>
+            <div><span class="bld-card-val">—</span><span class="bld-card-lbl">Floors</span></div>
+          </div>
+          <span class="bld-card-link">Click to view →</span>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
